@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0162-find-peak-element](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0162-find-peak-element) |
+| [0200-number-of-islands](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0260-single-number-iii) |
 | [0303-range-sum-query-immutable](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0303-range-sum-query-immutable) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0733-flood-fill](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0733-flood-fill) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0099-recover-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0113-path-sum-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0200-number-of-islands](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0210-course-schedule-ii) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -450,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0210-course-schedule-ii) |
 | [0513-find-bottom-left-tree-value](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0513-find-bottom-left-tree-value) |
@@ -502,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0547-number-of-provinces) |
 | [2685-count-the-number-of-complete-components](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
