@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0055-jump-game](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0162-find-peak-element](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0162-find-peak-element) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0605-can-place-flowers) |
@@ -598,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0055-jump-game) |
 | [0647-palindromic-substrings](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/0647-palindromic-substrings) |
 | [1162-as-far-from-land-as-possible](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/1162-as-far-from-land-as-possible) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/2k24cs1p2411478-png/leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
