@@ -2,18 +2,25 @@ class Solution {
     public int secondHighest(String s) {
         int first = -1;
         int second = -1;
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
-            if (Character.isDigit(c)){
-                int num = c - '0';
-                if (num > first) {
-                    second = first;
-                    first = num;
-                } else if (num < first && num > second) {
-                    second = num;
-                }
+
+        for (char ch : s.toCharArray()) {
+            char value = ch;
+
+            if (value < '0' || value > '9') {
+                continue;
+            }
+
+            int digit = value - '0';
+
+            if (digit > first) {
+                second = first;
+                first = digit;
+            } 
+            else if (digit > second && digit != first) {
+                second = digit;
             }
         }
+
         return second;
     }
 }
